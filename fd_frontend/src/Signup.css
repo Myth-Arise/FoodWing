@@ -1,0 +1,195 @@
+.card-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.signup-container, .login-container, .dashboard-container {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2.5rem 2rem 2rem 2rem;
+  background: linear-gradient(135deg, #e3f0ff 0%, #b6d0ff 60%, #fff 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+.signup-form, .login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.signup-form input, .login-form input {
+  padding: 0.85rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #23272f;
+  color: #f5f6fa;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  transition: background 0.2s, color 0.2s;
+}
+.signup-form input:focus, .login-form input:focus {
+  outline: 2px solid #007bff;
+  background: #1a1d23;
+}
+.signup-form button, .login-form button {
+  padding: 0.85rem;
+  background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+}
+.signup-form button:hover, .login-form button:hover {
+  background: linear-gradient(90deg, #0056b3 0%, #007bff 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+.success-message {
+  color: #28a745;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+.error-message {
+  color: #dc3545;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+.switch-link {
+  margin-top: 2rem;
+  font-size: 1.05rem;
+}
+.switch-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.switch-link a:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+.signup-container h2, .login-container h2, .dashboard-container h2 {
+  margin-bottom: 1.5rem;
+  color: #1a1d23;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.dashboard-container p {
+  color: #23272f;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+.donate-btn {
+  margin-top: 2rem;
+  padding: 0.85rem 2.2rem;
+  background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+}
+.donate-btn:hover {
+  background: linear-gradient(90deg, #0056b3 0%, #007bff 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.modal-bg {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.25);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Remove scrollbars from background */
+  overflow: hidden;
+}
+.modal-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  padding: 2rem 2rem 1.5rem 2rem;
+  min-width: 340px;
+  max-width: 95vw;
+  width: auto;
+  max-height: 90vh;
+  /* Hide scrollbars but allow scrolling */
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+  z-index: 1001;
+  text-align: left;
+  scrollbar-width: none; /* Firefox */
+  display: inline-block;
+}
+.modal-card::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.modal-card .signup-form {
+  gap: 0.7rem;
+}
+.modal-card input, .modal-card textarea, .modal-card select {
+  background: #23272f;
+  color: #f5f6fa;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+.modal-card input:focus, .modal-card textarea:focus, .modal-card select:focus {
+  outline: 2px solid #007bff;
+  background: #1a1d23;
+}
+.modal-card textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+.modal-card button[type="submit"] {
+  background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+  color: #fff;
+  font-weight: 600;
+}
+.modal-card button[type="button"] {
+  background: #dc3545;
+  color: #fff;
+  font-weight: 600;
+}
+.modal-card .form-row {
+  display: flex;
+  gap: 1rem;
+}
+.modal-card .form-row > * {
+  flex: 1;
+}
+@media (max-width: 600px) {
+  .modal-card {
+    width: 98vw;
+    min-width: unset;
+    padding: 1rem 0.5rem;
+  }
+  .modal-card .form-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

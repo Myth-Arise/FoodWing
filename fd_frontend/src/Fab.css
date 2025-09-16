@@ -1,0 +1,34 @@
+/* Floating Action Button (FAB) styles for Dashboard */
+.fab-donate {
+  position: fixed;
+  right: 2.2rem;
+  bottom: 2.2rem;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #007bff 60%, #00c6ff 100%);
+  color: #fff;
+  box-shadow: 0 8px 32px #007bff55, 0 2px 8px #23272f22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  border: none;
+  cursor: pointer;
+  z-index: 100;
+  transition: box-shadow 0.3s, transform 0.2s, background 0.3s;
+}
+.fab-donate:hover {
+  background: linear-gradient(135deg, #0056b3 60%, #007bff 100%);
+  box-shadow: 0 12px 36px #007bff88, 0 2px 8px #23272f44;
+  transform: scale(1.08);
+}
+@media (max-width: 600px) {
+  .fab-donate {
+    right: 1.2rem;
+    bottom: 1.2rem;
+    width: 52px;
+    height: 52px;
+    font-size: 1.6rem;
+  }
+}
